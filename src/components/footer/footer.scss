@@ -1,0 +1,125 @@
+.site-footer {
+  background: #0b0b0b;
+  color: #fff;
+  padding: 3.5rem 3rem 2rem;
+
+  &__container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr;
+    gap: 3rem;
+    padding-bottom: 2.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  &__brandTop {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.8rem;
+
+    img {
+      width: 36px;
+      height: 36px;
+      object-fit: contain;
+    }
+
+    h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+    }
+  }
+
+  &__brand p {
+    color: rgba(255, 255, 255, 0.75);
+    line-height: 1.6;
+    max-width: 320px;
+  }
+
+  &__col {
+    h4 {
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+
+      li {
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+        margin-bottom: 0.7rem;
+        color: rgba(255, 255, 255, 0.78);
+        font-size: 0.95rem;
+
+        .icon {
+          width: 18px;
+          opacity: 0.9;
+        }
+      }
+    }
+
+    .links a {
+      color: rgba(255, 255, 255, 0.78);
+      text-decoration: none;
+
+      &:hover {
+        color: #fff;
+      }
+    }
+  }
+
+  &__bottom {
+    text-align: center;
+    padding-top: 1.8rem;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .site-footer {
+    padding: 3rem 1.5rem 1.8rem;
+
+    &__grid {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+    &__brand p {
+      max-width: 100%;
+    }
+  }
+}
+.logoIcon {
+  background-color: #00745a;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 16px;
+}
+
+.site-footer__brandTop {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-bottom: 0.8rem;
+}
+
+.site-footer__col ul li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}

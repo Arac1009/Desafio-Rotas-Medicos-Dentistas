@@ -1,0 +1,50 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 3rem;
+  border-bottom: 1px solid #e5e5e5;
+  background: #fff;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+
+  img {
+    width: 28px;
+  }
+
+  h2 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #111;
+  }
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.home {
+  text-decoration: none;
+  color: #111;
+  font-weight: 500;
+}
+
+.voluntario {
+  text-decoration: none;
+  background-color: #00745a;
+  color: white;
+  padding: 0.55rem 1.2rem;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.2s;
+
+  &:hover {
+    background-color: #00624c;
+  }
+}
